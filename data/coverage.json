@@ -5,7 +5,7 @@
       "lat": -31.412943,
       "lng": -64.1966036
     },
-    "fetchedAt": "2026-11-28T21:03:35.196Z",
+    "fetchedAt": "2026-11-28T21:33:08.030Z",
     "storesAvailable": 49,
     "storesScanned": 49,
     "storesSeen": 49,
@@ -20,7 +20,7 @@
       "La Anónima"
     ],
     "catalogCoverage": {
-      "itemsSeen": 6863,
+      "itemsSeen": 6392,
       "aislesAnnounced": null,
       "sampled": true,
       "truncated": false
@@ -33,27 +33,32 @@
       "lat": -31.412943,
       "lng": -64.1966036
     },
-    "fetchedAt": "2026-11-28T21:04:31.922Z",
-    "storesAvailable": 22,
-    "storesScanned": 22,
-    "storesSeen": 22,
+    "fetchedAt": "2026-11-28T21:33:14.091Z",
+    "storesAvailable": null,
+    "storesScanned": 0,
+    "storesSeen": 0,
     "storesByKind": {
-      "super": 7,
-      "vertical": 15,
+      "super": 0,
+      "vertical": 0,
       "otro": 0
     },
     "missingChains": [
       "Coto",
+      "Día",
+      "La Anónima",
+      "Jumbo",
+      "Disco",
+      "Carrefour",
       "Vea",
       "Makro"
     ],
     "catalogCoverage": {
-      "itemsSeen": 4597,
-      "aislesAnnounced": 0,
-      "sampled": false,
+      "itemsSeen": 0,
+      "aislesAnnounced": null,
+      "sampled": true,
       "truncated": false
     },
-    "health": "ok"
+    "health": "dead"
   },
   {
     "platform": "UberEats",
@@ -61,7 +66,7 @@
       "lat": -31.412943,
       "lng": -64.1966036
     },
-    "fetchedAt": "2026-11-28T21:04:41.750Z",
+    "fetchedAt": "2026-11-28T21:33:23.597Z",
     "storesAvailable": 22,
     "storesScanned": 22,
     "storesSeen": 22,
