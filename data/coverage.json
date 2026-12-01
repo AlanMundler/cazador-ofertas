@@ -5,7 +5,7 @@
       "lat": -31.412943,
       "lng": -64.1966036
     },
-    "fetchedAt": "2026-12-01T07:32:18.426Z",
+    "fetchedAt": "2026-12-01T08:02:28.273Z",
     "storesAvailable": 35,
     "storesScanned": 35,
     "storesSeen": 35,
@@ -33,7 +33,7 @@
       "lat": -31.412943,
       "lng": -64.1966036
     },
-    "fetchedAt": "2026-12-01T07:33:13.263Z",
+    "fetchedAt": "2026-12-01T08:03:35.497Z",
     "storesAvailable": 22,
     "storesScanned": 22,
     "storesSeen": 22,
@@ -61,7 +61,7 @@
       "lat": -31.412943,
       "lng": -64.1966036
     },
-    "fetchedAt": "2026-12-01T07:33:29.353Z",
+    "fetchedAt": "2026-12-01T08:03:54.302Z",
     "storesAvailable": 23,
     "storesScanned": 23,
     "storesSeen": 23,
@@ -79,7 +79,7 @@
       "Makro"
     ],
     "catalogCoverage": {
-      "itemsSeen": 1807,
+      "itemsSeen": 1861,
       "aislesAnnounced": null,
       "sampled": true,
       "truncated": false
