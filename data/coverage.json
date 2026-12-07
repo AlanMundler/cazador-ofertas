@@ -5,22 +5,23 @@
       "lat": -31.412943,
       "lng": -64.1966036
     },
-    "fetchedAt": "2026-12-07T23:03:13.083Z",
-    "storesAvailable": 49,
-    "storesScanned": 49,
-    "storesSeen": 49,
+    "fetchedAt": "2026-12-07T23:33:09.492Z",
+    "storesAvailable": 48,
+    "storesScanned": 48,
+    "storesSeen": 48,
     "storesByKind": {
-      "super": 5,
+      "super": 4,
       "vertical": 44,
       "otro": 0
     },
     "missingChains": [
       "Coto",
       "Día",
-      "La Anónima"
+      "La Anónima",
+      "Jumbo"
     ],
     "catalogCoverage": {
-      "itemsSeen": 6815,
+      "itemsSeen": 6496,
       "aislesAnnounced": null,
       "sampled": true,
       "truncated": false
@@ -33,27 +34,22 @@
       "lat": -31.412943,
       "lng": -64.1966036
     },
-    "fetchedAt": "2026-12-07T23:04:23.907Z",
+    "fetchedAt": "2026-12-07T23:34:17.791Z",
     "storesAvailable": 22,
     "storesScanned": 22,
     "storesSeen": 22,
     "storesByKind": {
-      "super": 0,
-      "vertical": 22,
+      "super": 7,
+      "vertical": 15,
       "otro": 0
     },
     "missingChains": [
       "Coto",
-      "Día",
-      "La Anónima",
-      "Jumbo",
-      "Disco",
-      "Carrefour",
       "Vea",
       "Makro"
     ],
     "catalogCoverage": {
-      "itemsSeen": 5856,
+      "itemsSeen": 5546,
       "aislesAnnounced": 0,
       "sampled": false,
       "truncated": false
@@ -66,7 +62,7 @@
       "lat": -31.412943,
       "lng": -64.1966036
     },
-    "fetchedAt": "2026-12-07T23:04:46.056Z",
+    "fetchedAt": "2026-12-07T23:34:45.879Z",
     "storesAvailable": 24,
     "storesScanned": 24,
     "storesSeen": 24,
@@ -84,7 +80,7 @@
       "Makro"
     ],
     "catalogCoverage": {
-      "itemsSeen": 2437,
+      "itemsSeen": 2438,
       "aislesAnnounced": null,
       "sampled": true,
       "truncated": false
