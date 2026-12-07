@@ -5,13 +5,13 @@
       "lat": -31.412943,
       "lng": -64.1966036
     },
-    "fetchedAt": "2026-12-07T09:32:24.544Z",
-    "storesAvailable": 37,
-    "storesScanned": 37,
-    "storesSeen": 37,
+    "fetchedAt": "2026-12-07T10:02:36.326Z",
+    "storesAvailable": 49,
+    "storesScanned": 49,
+    "storesSeen": 49,
     "storesByKind": {
       "super": 5,
-      "vertical": 32,
+      "vertical": 44,
       "otro": 0
     },
     "missingChains": [
@@ -20,7 +20,7 @@
       "La Anónima"
     ],
     "catalogCoverage": {
-      "itemsSeen": 3343,
+      "itemsSeen": 5357,
       "aislesAnnounced": null,
       "sampled": true,
       "truncated": false
@@ -33,7 +33,7 @@
       "lat": -31.412943,
       "lng": -64.1966036
     },
-    "fetchedAt": "2026-12-07T09:33:31.790Z",
+    "fetchedAt": "2026-12-07T10:03:41.970Z",
     "storesAvailable": 22,
     "storesScanned": 22,
     "storesSeen": 22,
@@ -48,7 +48,7 @@
       "Makro"
     ],
     "catalogCoverage": {
-      "itemsSeen": 4927,
+      "itemsSeen": 4943,
       "aislesAnnounced": 0,
       "sampled": false,
       "truncated": false
@@ -61,7 +61,7 @@
       "lat": -31.412943,
       "lng": -64.1966036
     },
-    "fetchedAt": "2026-12-07T09:33:52.078Z",
+    "fetchedAt": "2026-12-07T10:04:05.878Z",
     "storesAvailable": 24,
     "storesScanned": 24,
     "storesSeen": 24,
@@ -79,7 +79,7 @@
       "Makro"
     ],
     "catalogCoverage": {
-      "itemsSeen": 2277,
+      "itemsSeen": 2158,
       "aislesAnnounced": null,
       "sampled": true,
       "truncated": false
