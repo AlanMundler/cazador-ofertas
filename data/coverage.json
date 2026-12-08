@@ -5,7 +5,7 @@
       "lat": -31.412943,
       "lng": -64.1966036
     },
-    "fetchedAt": "2026-12-08T02:02:45.885Z",
+    "fetchedAt": "2026-12-08T02:32:29.173Z",
     "storesAvailable": 36,
     "storesScanned": 36,
     "storesSeen": 36,
@@ -21,7 +21,7 @@
       "Jumbo"
     ],
     "catalogCoverage": {
-      "itemsSeen": 3152,
+      "itemsSeen": 3151,
       "aislesAnnounced": null,
       "sampled": true,
       "truncated": false
@@ -34,7 +34,7 @@
       "lat": -31.412943,
       "lng": -64.1966036
     },
-    "fetchedAt": "2026-12-08T02:03:51.578Z",
+    "fetchedAt": "2026-12-08T02:33:37.757Z",
     "storesAvailable": 22,
     "storesScanned": 22,
     "storesSeen": 22,
@@ -49,7 +49,7 @@
       "Makro"
     ],
     "catalogCoverage": {
-      "itemsSeen": 5373,
+      "itemsSeen": 4957,
       "aislesAnnounced": 0,
       "sampled": false,
       "truncated": false
@@ -62,14 +62,14 @@
       "lat": -31.412943,
       "lng": -64.1966036
     },
-    "fetchedAt": "2026-12-08T02:04:02.414Z",
+    "fetchedAt": "2026-12-08T02:34:01.399Z",
     "storesAvailable": 24,
     "storesScanned": 24,
     "storesSeen": 24,
     "storesByKind": {
       "super": 2,
-      "vertical": 22,
-      "otro": 0
+      "vertical": 3,
+      "otro": 19
     },
     "missingChains": [
       "Jumbo",
@@ -80,11 +80,11 @@
       "Makro"
     ],
     "catalogCoverage": {
-      "itemsSeen": 0,
+      "itemsSeen": 2267,
       "aislesAnnounced": null,
       "sampled": true,
       "truncated": false
     },
-    "health": "dead"
+    "health": "ok"
   }
 ]
