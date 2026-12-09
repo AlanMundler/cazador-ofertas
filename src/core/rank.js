@@ -1,6 +1,7 @@
 // Ranking intra-plataforma. Nunca compara precios entre apps.
 
 import { brandKey, normalizeName, productKey, sizeKey } from './identity.js';
+import { isExcludedProduct } from './filters.js';
 import { PLATFORM_IDS } from './platforms.js';
 
 const PLATFORMS = PLATFORM_IDS;
@@ -55,6 +56,10 @@ export function rankByPlatform(products, { minDiscount = 30, flash = 75, maxPerS
     }
     if (product.deliverability === 'unverified') {
       reject('deliverability_unverified');
+      continue;
+    }
+    if (isExcludedProduct(product)) {
+      reject('excluded_product');
       continue;
     }
 
