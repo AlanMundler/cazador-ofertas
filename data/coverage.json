@@ -5,7 +5,7 @@
       "lat": -31.412943,
       "lng": -64.1966036
     },
-    "fetchedAt": "2026-12-24T21:32:47.757Z",
+    "fetchedAt": "2026-12-24T22:03:31.765Z",
     "storesAvailable": 45,
     "storesScanned": 45,
     "storesSeen": 45,
@@ -34,7 +34,7 @@
       "lat": -31.412943,
       "lng": -64.1966036
     },
-    "fetchedAt": "2026-12-24T21:33:42.772Z",
+    "fetchedAt": "2026-12-24T22:04:54.067Z",
     "storesAvailable": 22,
     "storesScanned": 22,
     "storesSeen": 22,
@@ -62,13 +62,13 @@
       "lat": -31.412943,
       "lng": -64.1966036
     },
-    "fetchedAt": "2026-12-24T21:33:54.890Z",
-    "storesAvailable": 26,
-    "storesScanned": 26,
-    "storesSeen": 26,
+    "fetchedAt": "2026-12-24T22:05:04.661Z",
+    "storesAvailable": 25,
+    "storesScanned": 25,
+    "storesSeen": 25,
     "storesByKind": {
       "super": 2,
-      "vertical": 24,
+      "vertical": 23,
       "otro": 0
     },
     "missingChains": [
