@@ -5,7 +5,7 @@
       "lat": -31.412943,
       "lng": -64.1966036
     },
-    "fetchedAt": "2026-12-25T13:02:36.061Z",
+    "fetchedAt": "2026-12-25T13:32:19.860Z",
     "storesAvailable": 35,
     "storesScanned": 35,
     "storesSeen": 35,
@@ -20,7 +20,7 @@
       "La Anónima"
     ],
     "catalogCoverage": {
-      "itemsSeen": 3387,
+      "itemsSeen": 3416,
       "aislesAnnounced": null,
       "sampled": true,
       "truncated": false
@@ -33,7 +33,7 @@
       "lat": -31.412943,
       "lng": -64.1966036
     },
-    "fetchedAt": "2026-12-25T13:03:49.586Z",
+    "fetchedAt": "2026-12-25T13:33:21.005Z",
     "storesAvailable": 22,
     "storesScanned": 22,
     "storesSeen": 22,
@@ -61,7 +61,7 @@
       "lat": -31.412943,
       "lng": -64.1966036
     },
-    "fetchedAt": "2026-12-25T13:03:59.088Z",
+    "fetchedAt": "2026-12-25T13:33:30.235Z",
     "storesAvailable": 24,
     "storesScanned": 24,
     "storesSeen": 24,
