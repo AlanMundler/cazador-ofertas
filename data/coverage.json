@@ -5,28 +5,32 @@
       "lat": -31.412943,
       "lng": -64.1966036
     },
-    "fetchedAt": "2026-12-24T23:32:23.343Z",
-    "storesAvailable": 33,
-    "storesScanned": 33,
-    "storesSeen": 33,
+    "fetchedAt": "2026-12-25T00:01:22.688Z",
+    "storesAvailable": 0,
+    "storesScanned": 0,
+    "storesSeen": 0,
     "storesByKind": {
-      "super": 4,
-      "vertical": 29,
+      "super": 0,
+      "vertical": 0,
       "otro": 0
     },
     "missingChains": [
       "Coto",
       "Día",
       "La Anónima",
+      "Jumbo",
+      "Disco",
+      "Carrefour",
+      "Vea",
       "Makro"
     ],
     "catalogCoverage": {
-      "itemsSeen": 3024,
+      "itemsSeen": 0,
       "aislesAnnounced": null,
       "sampled": true,
       "truncated": false
     },
-    "health": "ok"
+    "health": "dead"
   },
   {
     "platform": "PedidosYa",
@@ -34,7 +38,7 @@
       "lat": -31.412943,
       "lng": -64.1966036
     },
-    "fetchedAt": "2026-12-24T23:33:33.840Z",
+    "fetchedAt": "2026-12-25T00:02:26.735Z",
     "storesAvailable": 22,
     "storesScanned": 22,
     "storesSeen": 22,
@@ -62,7 +66,7 @@
       "lat": -31.412943,
       "lng": -64.1966036
     },
-    "fetchedAt": "2026-12-24T23:33:44.664Z",
+    "fetchedAt": "2026-12-25T00:02:37.899Z",
     "storesAvailable": 24,
     "storesScanned": 24,
     "storesSeen": 24,
