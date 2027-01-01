@@ -5,7 +5,7 @@
       "lat": -31.412943,
       "lng": -64.1966036
     },
-    "fetchedAt": "2027-01-01T02:44:00.370Z",
+    "fetchedAt": "2027-01-01T03:01:26.204Z",
     "storesAvailable": 0,
     "storesScanned": 0,
     "storesSeen": 0,
@@ -38,7 +38,7 @@
       "lat": -31.412943,
       "lng": -64.1966036
     },
-    "fetchedAt": "2027-01-01T02:46:35.052Z",
+    "fetchedAt": "2027-01-01T03:02:35.126Z",
     "storesAvailable": 22,
     "storesScanned": 22,
     "storesSeen": 22,
@@ -53,7 +53,7 @@
       "Makro"
     ],
     "catalogCoverage": {
-      "itemsSeen": 8048,
+      "itemsSeen": 7730,
       "aislesAnnounced": 0,
       "sampled": false,
       "truncated": false
@@ -66,7 +66,7 @@
       "lat": -31.412943,
       "lng": -64.1966036
     },
-    "fetchedAt": "2027-01-01T02:46:41.377Z",
+    "fetchedAt": "2027-01-01T03:02:40.909Z",
     "storesAvailable": null,
     "storesScanned": 0,
     "storesSeen": 0,
